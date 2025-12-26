@@ -1,0 +1,31 @@
+<div id=`${idString}` class=`${classString}`>
+    <script>
+        const ctx = document.getElementById('myChart');
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: chartLabels,
+                datasets: [{
+                    label: datasetLabel,
+                    data: currentData,
+                    borderWidth: currentBorder
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: startAtZero
+                    }
+                }
+            }
+        });
+    </script>
+</div>
+
+<style>
+    #${idString}{
+        display:grid;
+        grid-template-columns:1fr;
+    }
+</style>

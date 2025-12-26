@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="/style/index.css" rel="stylesheet">
+        <link href="/style/chartJS.css" rel="stylesheet">
+    </head>
+    <body>
+        <!-- BitCoin -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/Bitcoin.webp"/>
+                <span class="title">BitCoin</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="btcusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues btcDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues btcDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues btcDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues btcDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues btcDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues btcDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues btcVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues btcVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues btcVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues btcVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues btcVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues btcVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="BTCUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of BitCoin -->
+        
+        <!-- Ether -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/ethereum.webp"/>
+                <span class="title">Ethereum</span> 
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice"id="ethusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues ethDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues ethDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues ethDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues ethDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues ethDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues ethDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues ethVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues ethVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues ethVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues ethVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues ethVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues ethVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="ETHUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of Ether -->
+        
+        <!-- KNC -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/KNC.webp"/>
+                <span class="title">KNC</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="kncusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues kncDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues kncDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues kncDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues kncDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues kncDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues kncDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues kncVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues kncVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues kncVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues kncVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues kncVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues kncVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="KNCUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of KNC -->
+        
+        <!-- BCH -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/BCH.webp"/>
+                <span class="title">BCH</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="bchusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues bchDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues bchDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues bchDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues bchDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues bchDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues bchDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues bchVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues bchVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues bchVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues bchVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues bchVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues bchVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="BCHUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of BCH -->
+        
+        <!-- Zec -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/ZEC.webp"/>
+                <span class="title">ZEC</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="zecusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues zecDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues zecDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues zecDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues zecDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues zecDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues zecDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues zecVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues zecVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues zecVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues zecVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues zecVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues zecVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="ZECUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of Zec -->
+        
+        <!-- SOL -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/SOL.webp"/>
+                <span class="title">SOL</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="solusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues solDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues solDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues solDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues solDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues solDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues solDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues solVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues solVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues solVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues solVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues solVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues solVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="SOLUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of SOL -->
+        
+        <!-- NMR -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/NMR.webp"/>
+                <span class="title">NMR</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="nmrusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues nmrDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues nmrDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues nmrDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues nmrDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues nmrDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues nmrDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues nmrVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues nmrVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues nmrVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues nmrVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues nmrVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues nmrVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="NMRUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of NMR -->
+        
+        <!-- MPL -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/MPL.webp"/>
+                <span class="title">MPL</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="mplusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues mplDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues mplDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues mplDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues mplDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues mplDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues mplDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues mplVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues mplVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues mplVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues mplVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues mplVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues mplVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="MPLUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of MPL -->
+        
+        <!-- LTC -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/LTC.webp"/>
+                <span class="title">LTC</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="ltcusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues ltcDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues ltcDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues ltcDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues ltcDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues ltcDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues ltcDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues ltcVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues ltcVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues ltcVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues ltcVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues ltcVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues ltcVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="LTCUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of LTC -->
+        
+        <!-- PAXG -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/PAXG.webp"/>
+                <span class="title">PAXG</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="paxgusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues paxgDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues paxgDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues paxgDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues paxgDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues paxgDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues paxgDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues paxgVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues paxgVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues paxgVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues paxgVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues paxgVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues paxgVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="PAXGUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of PAXG -->
+        
+        <!-- RARE -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/RARE.webp"/>
+                <span class="title">RARE</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="rareusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues rareDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues rareDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues rareDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues rareDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues rareDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues rareDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues rareVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues rareVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues rareVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues rareVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues rareVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues rareVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="RAREUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of RARE -->
+        
+        <!-- LINK -->
+        <div class="chartContainer">
+            <div class="titleContainer">
+                <img class="icon" src="/img/LINK.webp"/>
+                <span class="title">LINK</span>
+            </div>
+            <div class="fluentGrid moneyContainer">
+                <div id="differenceContainer">
+                    <span>Current Price:  </span>
+                    <span class="moneyValues currentPrice" id="linkusdPrice"></span>
+                </div>
+                <div id="targetContainer">
+                    <span>Target Sell: </span>
+                    <span class="moneyValues targetSell"></span>
+                </div>
+                <div id="boughtAtContainer">
+                    <span>Bought At: </span>
+                    <span class="moneyValues boughtAt"></span>
+                </div>
+                <div id="moneyInContainer">
+                    <span>Money In: </span>
+                    <span class="moneyValues moneyIn"></span>
+                </div> <!-- End of moneyIn container -->
+            </div> <!-- End of money container -->
+            <div class="fluentGrid trendsContainer">
+                <div class="deltaContainer subGrid">
+                    <div class="fiveMinDeltaContainer">
+                        <span>5 Min Delta: </span>
+                        <span id="" class="deltaValues linkDeltas fiveMinDelta"></span>
+                    </div>
+                    <div class="fifteenMinDeltaContainer">
+                        <span>15 Min Delta: </span>
+                        <span class="deltaValues linkDeltas fifteenMinDelta"></span>
+                    </div>
+                    <div class="oneHourDeltaContainer">
+                        <span>1 Hour Delta: </span>
+                        <span class="deltaValues linkDeltas oneHourDelta"></span>
+                    </div>
+                    <div class="sixHourDeltaContainer">
+                        <span>6 Hour Delta: </span>
+                        <span class="deltaValues linkDeltas sixHourDelta"></span>
+                    </div>
+                    <div class="oneDayDeltaContainer">
+                        <span>1 Day Delta: </span>
+                        <span class="deltaValues linkDeltas oneDayDelta"></span>
+                    </div>
+                    <div class="threeDayDeltaContainer">
+                        <span>3 Day Delta: </span>
+                        <span class="deltaValues linkDeltas threeDayDelta"></span>
+                    </div> <!-- End of three day delta -->
+                </div> <!-- End of delta container -->
+                <div class="volumeContainer subGrid">
+                    <div class="fiveMinVolumeContainer">
+                        <span>5 Min Vol: </span>
+                        <span class="volValues linkVols fiveMinVolume"></span>
+                    </div>
+                    <div id="fifteenMinVolumeContainer">
+                        <span>15 Min Vol: </span>
+                        <span class="volValues linkVols fifteenMinVolume"></span>
+                    </div>
+                    <div class="oneHourVolumeContainer">
+                        <span>1 Hour Vol: </span>
+                        <span class="volValues linkVols oneHourVolume"></span>
+                    </div>
+                    <div class="sixHourVolumeContainer">
+                        <span>6 Hour Vol: </span>
+                        <span class="volValues linkVols sixHourVolume"></span>
+                    </div>
+                    <div class="oneDayVolumeContainer">
+                        <span>1 Day Vol: </span>
+                        <span class="volValues linkVols oneDayVolume"></span>
+                    </div>
+                    <div class="threeDayVolumeContainer">
+                        <span>3 Day Vol: </span>
+                        <span class="volValues linkVols threeDayVolume"></span>
+                    </div> <!-- End of three day volume -->
+                </div> <!-- End of volume container -->
+            </div> <!-- End of trends of container -->
+            <canvas id="LINKUSD" class="chartJS"></canvas>
+        </div>
+        <!-- End of LINK -->
+        
+        
+        <footer>
+            <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+            <script src="/js/index.mjs" type="module"></script>
+        </footer>
+    </body>
+</html>
